@@ -1,0 +1,66 @@
+-- The C compiler identification is GNU 13.3.0
+-- The CXX compiler identification is GNU 13.3.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+-- Found rclcpp: 28.1.13 (/opt/ros/jazzy/share/rclcpp/cmake)
+-- Found rosidl_generator_c: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+-- Found rosidl_generator_cpp: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+-- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+-- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+-- Using RMW implementation 'rmw_fastrtps_cpp' as default
+-- Found sensor_msgs: 5.3.6 (/opt/ros/jazzy/share/sensor_msgs/cmake)
+-- Found cv_bridge: 4.1.0 (/opt/ros/jazzy/share/cv_bridge/cmake)
+-- Found message_filters: 4.11.9 (/opt/ros/jazzy/share/message_filters/cmake)
+-- Found OpenCV: /usr (found version "4.6.0") 
+-- Found px4_msgs: 2.0.1 (/home/tejas/Drone/vio/ros_ws/install/px4_msgs/share/px4_msgs/cmake)
+-- Found nav_msgs: 5.3.6 (/opt/ros/jazzy/share/nav_msgs/cmake)
+-- Found tf2_ros: 0.36.16 (/opt/ros/jazzy/share/tf2_ros/cmake)
+-- Found OpenGL: /usr/lib/x86_64-linux-gnu/libOpenGL.so   
+-- Found GLEW: /usr/include (found version "2.2.0") 
+-- Configuring done (1.6s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/tejas/Drone/vio/ros_ws/build/orbslam3_wrapper
+[ 66%] [32mBuilding CXX object CMakeFiles/orbslam3_node.dir/src/orbslam3_output.cpp.o[0m
+[ 66%] [32mBuilding CXX object CMakeFiles/orbslam3_node.dir/src/orbslam3_node.cpp.o[0m
+[100%] [32m[1mLinking CXX executable orbslam3_node[0m
+[100%] Built target orbslam3_node
+-- Install configuration: ""
+-- Installing: /home/tejas/Drone/vio/ros_ws/install/orbslam3_wrapper/lib/orbslam3_wrapper/orbslam3_node
+-- Set non-toolchain portion of runtime path of "/home/tejas/Drone/vio/ros_ws/install/orbslam3_wrapper/lib/orbslam3_wrapper/orbslam3_node" to "/home/tejas/Drone/vio/Pangolin/build"
+-- Installing: /home/tejas/Drone/vio/ros_ws/install/orbslam3_wrapper/share/orbslam3_wrapper/config
+-- Installing: /home/tejas/Drone/vio/ros_ws/install/orbslam3_wrapper/share/orbslam3_wrapper/config/stereo_inertial.yaml
+-- Installing: /home/tejas/Drone/vio/ros_ws/install/orbslam3_wrapper/share/orbslam3_wrapper/config/TUM-VI.yaml
+-- Up-to-date: /home/tejas/Drone/vio/ros_ws/install/orbslam3_wrapper/share/orbslam3_wrapper/config
+-- Up-to-date: /home/tejas/Drone/vio/ros_ws/install/orbslam3_wrapper/share/orbslam3_wrapper/config/stereo_inertial.yaml
+-- Up-to-date: /home/tejas/Drone/vio/ros_ws/install/orbslam3_wrapper/share/orbslam3_wrapper/config/TUM-VI.yaml
+-- Installing: /home/tejas/Drone/vio/ros_ws/install/orbslam3_wrapper/share/orbslam3_wrapper//launch
+-- Installing: /home/tejas/Drone/vio/ros_ws/install/orbslam3_wrapper/share/orbslam3_wrapper//launch/orbslam3.launch.py
+-- Installing: /home/tejas/Drone/vio/ros_ws/install/orbslam3_wrapper/share/ament_index/resource_index/package_run_dependencies/orbslam3_wrapper
+-- Installing: /home/tejas/Drone/vio/ros_ws/install/orbslam3_wrapper/share/ament_index/resource_index/parent_prefix_path/orbslam3_wrapper
+-- Installing: /home/tejas/Drone/vio/ros_ws/install/orbslam3_wrapper/share/orbslam3_wrapper/environment/ament_prefix_path.sh
+-- Installing: /home/tejas/Drone/vio/ros_ws/install/orbslam3_wrapper/share/orbslam3_wrapper/environment/ament_prefix_path.dsv
+-- Installing: /home/tejas/Drone/vio/ros_ws/install/orbslam3_wrapper/share/orbslam3_wrapper/environment/path.sh
+-- Installing: /home/tejas/Drone/vio/ros_ws/install/orbslam3_wrapper/share/orbslam3_wrapper/environment/path.dsv
+-- Installing: /home/tejas/Drone/vio/ros_ws/install/orbslam3_wrapper/share/orbslam3_wrapper/local_setup.bash
+-- Installing: /home/tejas/Drone/vio/ros_ws/install/orbslam3_wrapper/share/orbslam3_wrapper/local_setup.sh
+-- Installing: /home/tejas/Drone/vio/ros_ws/install/orbslam3_wrapper/share/orbslam3_wrapper/local_setup.zsh
+-- Installing: /home/tejas/Drone/vio/ros_ws/install/orbslam3_wrapper/share/orbslam3_wrapper/local_setup.dsv
+-- Installing: /home/tejas/Drone/vio/ros_ws/install/orbslam3_wrapper/share/orbslam3_wrapper/package.dsv
+-- Installing: /home/tejas/Drone/vio/ros_ws/install/orbslam3_wrapper/share/ament_index/resource_index/packages/orbslam3_wrapper
+-- Installing: /home/tejas/Drone/vio/ros_ws/install/orbslam3_wrapper/share/orbslam3_wrapper/cmake/orbslam3_wrapperConfig.cmake
+-- Installing: /home/tejas/Drone/vio/ros_ws/install/orbslam3_wrapper/share/orbslam3_wrapper/cmake/orbslam3_wrapperConfig-version.cmake
+-- Installing: /home/tejas/Drone/vio/ros_ws/install/orbslam3_wrapper/share/orbslam3_wrapper/package.xml

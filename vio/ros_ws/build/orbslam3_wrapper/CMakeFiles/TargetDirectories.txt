@@ -1,0 +1,10 @@
+/home/tejas/Drone/vio/ros_ws/build/orbslam3_wrapper/CMakeFiles/uninstall.dir
+/home/tejas/Drone/vio/ros_ws/build/orbslam3_wrapper/CMakeFiles/orbslam3_wrapper_uninstall.dir
+/home/tejas/Drone/vio/ros_ws/build/orbslam3_wrapper/CMakeFiles/orbslam3_node.dir
+/home/tejas/Drone/vio/ros_ws/build/orbslam3_wrapper/CMakeFiles/test.dir
+/home/tejas/Drone/vio/ros_ws/build/orbslam3_wrapper/CMakeFiles/edit_cache.dir
+/home/tejas/Drone/vio/ros_ws/build/orbslam3_wrapper/CMakeFiles/rebuild_cache.dir
+/home/tejas/Drone/vio/ros_ws/build/orbslam3_wrapper/CMakeFiles/list_install_components.dir
+/home/tejas/Drone/vio/ros_ws/build/orbslam3_wrapper/CMakeFiles/install.dir
+/home/tejas/Drone/vio/ros_ws/build/orbslam3_wrapper/CMakeFiles/install/local.dir
+/home/tejas/Drone/vio/ros_ws/build/orbslam3_wrapper/CMakeFiles/install/strip.dir

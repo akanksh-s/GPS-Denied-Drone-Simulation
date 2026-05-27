@@ -1,0 +1,98 @@
+[0.009s] Invoking command in '/home/tejas/Drone/camera_bridge_ws/build/camera_bridge': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/tejas/Drone/camera_bridge_ws/src/camera_bridge -DCMAKE_INSTALL_PREFIX=/home/tejas/Drone/camera_bridge_ws/install/camera_bridge
+[0.069s] -- The C compiler identification is GNU 13.3.0
+[0.124s] -- The CXX compiler identification is GNU 13.3.0
+[0.145s] -- Detecting C compiler ABI info
+[0.243s] -- Detecting C compiler ABI info - done
+[0.251s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.251s] -- Detecting C compile features
+[0.251s] -- Detecting C compile features - done
+[0.262s] -- Detecting CXX compiler ABI info
+[0.379s] -- Detecting CXX compiler ABI info - done
+[0.386s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.386s] -- Detecting CXX compile features
+[0.387s] -- Detecting CXX compile features - done
+[0.390s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.536s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.655s] -- Found rclcpp: 28.1.13 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.704s] -- Found rosidl_generator_c: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.722s] -- Found rosidl_generator_cpp: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.738s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.758s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.834s] -- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[0.837s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[0.934s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[0.956s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[0.980s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.054s] -- Found sensor_msgs: 5.3.6 (/opt/ros/jazzy/share/sensor_msgs/cmake)
+[1.105s] -- Looking for gz-transport13 -- found version 13.5.0
+[1.111s] -- Searching for dependencies of gz-transport13
+[1.238s] -- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found version "3.21.12") 
+[1.253s] -- Config-file not installed for ZeroMQ -- checking for pkg-config
+[1.257s] -- Checking for module 'libzmq >= 4'
+[1.274s] --   Found libzmq, version 4.3.5
+[1.327s] -- Found ZeroMQ: TRUE (Required is at least version "4") 
+[1.331s] -- Checking for module 'uuid'
+[1.349s] --   Found uuid, version 2.39.3
+[1.391s] -- Found UUID: TRUE  
+[1.392s] -- Looking for gz-utils2 -- found version 2.2.1
+[1.392s] -- Searching for dependencies of gz-utils2
+[1.393s] -- Searching for <gz-utils2> component [cli]
+[1.394s] -- Looking for gz-utils2-cli -- found version 2.2.1
+[1.394s] -- Searching for dependencies of gz-utils2-cli
+[1.396s] -- Looking for gz-msgs10 -- found version 10.3.2
+[1.396s] -- Searching for dependencies of gz-msgs10
+[1.419s] -- Looking for gz-utils2 -- found version 2.2.1
+[1.421s] -- Looking for gz-math7 -- found version 7.5.2
+[1.421s] -- Searching for dependencies of gz-math7
+[1.421s] -- Looking for gz-utils2 -- found version 2.2.1
+[1.427s] -- Checking for module 'tinyxml2'
+[1.441s] --   Found tinyxml2, version 10.0.0
+[1.486s] -- Looking for gz-msgs10 -- found version 10.3.2
+[1.566s] -- Configuring done (1.5s)
+[1.591s] -- Generating done (0.0s)
+[1.596s] -- Build files have been written to: /home/tejas/Drone/camera_bridge_ws/build/camera_bridge
+[1.606s] Invoked command in '/home/tejas/Drone/camera_bridge_ws/build/camera_bridge' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/tejas/Drone/camera_bridge_ws/src/camera_bridge -DCMAKE_INSTALL_PREFIX=/home/tejas/Drone/camera_bridge_ws/install/camera_bridge
+[1.607s] Invoking command in '/home/tejas/Drone/camera_bridge_ws/build/camera_bridge': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/tejas/Drone/camera_bridge_ws/build/camera_bridge -- -j16 -l16
+[1.670s] [ 50%] [32mBuilding CXX object CMakeFiles/gz_image_bridge_double.dir/src/gz_image_bridge_double.cpp.o[0m
+[1.671s] [ 50%] [32mBuilding CXX object CMakeFiles/gz_image_bridge.dir/src/gz_image_bridge.cpp.o[0m
+[1.671s] [ 50%] [32mBuilding CXX object CMakeFiles/gz_image_bridge_rt_right.dir/src/gz_image_bridge_rt_right.cpp.o[0m
+[1.671s] [ 50%] [32mBuilding CXX object CMakeFiles/gz_image_bridge_rt_left.dir/src/gz_image_bridge_rt_left.cpp.o[0m
+[7.013s] [ 75%] [32m[1mLinking CXX executable gz_image_bridge_rt_right[0m
+[7.013s] [ 75%] [32m[1mLinking CXX executable gz_image_bridge_rt_left[0m
+[7.057s] [ 87%] [32m[1mLinking CXX executable gz_image_bridge[0m
+[7.102s] [100%] [32m[1mLinking CXX executable gz_image_bridge_double[0m
+[7.351s] [100%] Built target gz_image_bridge_rt_left
+[7.351s] [100%] Built target gz_image_bridge_rt_right
+[7.371s] [100%] Built target gz_image_bridge
+[7.420s] [100%] Built target gz_image_bridge_double
+[7.432s] Invoked command in '/home/tejas/Drone/camera_bridge_ws/build/camera_bridge' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/tejas/Drone/camera_bridge_ws/build/camera_bridge -- -j16 -l16
+[7.442s] Invoking command in '/home/tejas/Drone/camera_bridge_ws/build/camera_bridge': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/tejas/Drone/camera_bridge_ws/build/camera_bridge
+[7.454s] -- Install configuration: ""
+[7.454s] -- Installing: /home/tejas/Drone/camera_bridge_ws/install/camera_bridge/lib/camera_bridge/gz_image_bridge
+[7.457s] -- Set non-toolchain portion of runtime path of "/home/tejas/Drone/camera_bridge_ws/install/camera_bridge/lib/camera_bridge/gz_image_bridge" to ""
+[7.457s] -- Installing: /home/tejas/Drone/camera_bridge_ws/install/camera_bridge/lib/camera_bridge/gz_image_bridge_double
+[7.459s] -- Set non-toolchain portion of runtime path of "/home/tejas/Drone/camera_bridge_ws/install/camera_bridge/lib/camera_bridge/gz_image_bridge_double" to ""
+[7.460s] -- Installing: /home/tejas/Drone/camera_bridge_ws/install/camera_bridge/lib/camera_bridge/gz_image_bridge_rt_left
+[7.462s] -- Set non-toolchain portion of runtime path of "/home/tejas/Drone/camera_bridge_ws/install/camera_bridge/lib/camera_bridge/gz_image_bridge_rt_left" to ""
+[7.462s] -- Installing: /home/tejas/Drone/camera_bridge_ws/install/camera_bridge/lib/camera_bridge/gz_image_bridge_rt_right
+[7.463s] -- Set non-toolchain portion of runtime path of "/home/tejas/Drone/camera_bridge_ws/install/camera_bridge/lib/camera_bridge/gz_image_bridge_rt_right" to ""
+[7.463s] -- Installing: /home/tejas/Drone/camera_bridge_ws/install/camera_bridge/share/camera_bridge/launch
+[7.463s] -- Installing: /home/tejas/Drone/camera_bridge_ws/install/camera_bridge/share/camera_bridge/launch/camera_left.launch.py
+[7.464s] -- Installing: /home/tejas/Drone/camera_bridge_ws/install/camera_bridge/share/camera_bridge/launch/camera_stereo.launch.py
+[7.464s] -- Installing: /home/tejas/Drone/camera_bridge_ws/install/camera_bridge/share/camera_bridge/launch/camera_right.launch.py
+[7.464s] -- Installing: /home/tejas/Drone/camera_bridge_ws/install/camera_bridge/share/ament_index/resource_index/package_run_dependencies/camera_bridge
+[7.464s] -- Installing: /home/tejas/Drone/camera_bridge_ws/install/camera_bridge/share/ament_index/resource_index/parent_prefix_path/camera_bridge
+[7.464s] -- Installing: /home/tejas/Drone/camera_bridge_ws/install/camera_bridge/share/camera_bridge/environment/ament_prefix_path.sh
+[7.464s] -- Installing: /home/tejas/Drone/camera_bridge_ws/install/camera_bridge/share/camera_bridge/environment/ament_prefix_path.dsv
+[7.464s] -- Installing: /home/tejas/Drone/camera_bridge_ws/install/camera_bridge/share/camera_bridge/environment/path.sh
+[7.464s] -- Installing: /home/tejas/Drone/camera_bridge_ws/install/camera_bridge/share/camera_bridge/environment/path.dsv
+[7.465s] -- Installing: /home/tejas/Drone/camera_bridge_ws/install/camera_bridge/share/camera_bridge/local_setup.bash
+[7.465s] -- Installing: /home/tejas/Drone/camera_bridge_ws/install/camera_bridge/share/camera_bridge/local_setup.sh
+[7.465s] -- Installing: /home/tejas/Drone/camera_bridge_ws/install/camera_bridge/share/camera_bridge/local_setup.zsh
+[7.465s] -- Installing: /home/tejas/Drone/camera_bridge_ws/install/camera_bridge/share/camera_bridge/local_setup.dsv
+[7.465s] -- Installing: /home/tejas/Drone/camera_bridge_ws/install/camera_bridge/share/camera_bridge/package.dsv
+[7.466s] -- Installing: /home/tejas/Drone/camera_bridge_ws/install/camera_bridge/share/ament_index/resource_index/packages/camera_bridge
+[7.466s] -- Installing: /home/tejas/Drone/camera_bridge_ws/install/camera_bridge/share/camera_bridge/cmake/camera_bridgeConfig.cmake
+[7.466s] -- Installing: /home/tejas/Drone/camera_bridge_ws/install/camera_bridge/share/camera_bridge/cmake/camera_bridgeConfig-version.cmake
+[7.466s] -- Installing: /home/tejas/Drone/camera_bridge_ws/install/camera_bridge/share/camera_bridge/package.xml
+[7.468s] Invoked command in '/home/tejas/Drone/camera_bridge_ws/build/camera_bridge' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/tejas/Drone/camera_bridge_ws/build/camera_bridge

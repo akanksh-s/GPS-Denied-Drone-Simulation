@@ -1,0 +1,106 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-b610e8261dd3f73e0840.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.10.2"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "camera_bridge",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "camera_bridge_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-camera_bridge_uninstall-621085d280f6818ea0b6.json",
+					"name" : "camera_bridge_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "gz_image_bridge::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-gz_image_bridge-d4899aa357ad4017de52.json",
+					"name" : "gz_image_bridge",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "gz_image_bridge_double::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-gz_image_bridge_double-aabc6733bb7edf5a1aab.json",
+					"name" : "gz_image_bridge_double",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "gz_image_bridge_rt_left::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-gz_image_bridge_rt_left-9231e19168d0875987ed.json",
+					"name" : "gz_image_bridge_rt_left",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "gz_image_bridge_rt_right::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-gz_image_bridge_rt_right-a1be8d2c6f873b18518d.json",
+					"name" : "gz_image_bridge_rt_right",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-c4a8c4d218e8ce834053.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/tejas/Drone/camera_bridge_ws/build/camera_bridge",
+		"source" : "/home/tejas/Drone/camera_bridge_ws/src/camera_bridge"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 6
+	}
+}

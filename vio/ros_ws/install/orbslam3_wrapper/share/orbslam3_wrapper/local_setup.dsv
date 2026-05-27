@@ -1,0 +1,2 @@
+source;share/orbslam3_wrapper/environment/ament_prefix_path.sh
+source;share/orbslam3_wrapper/environment/path.sh

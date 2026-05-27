@@ -1,0 +1,13 @@
+/home/tejas/Drone/camera_bridge_ws/build/camera_bridge/CMakeFiles/uninstall.dir
+/home/tejas/Drone/camera_bridge_ws/build/camera_bridge/CMakeFiles/camera_bridge_uninstall.dir
+/home/tejas/Drone/camera_bridge_ws/build/camera_bridge/CMakeFiles/gz_image_bridge.dir
+/home/tejas/Drone/camera_bridge_ws/build/camera_bridge/CMakeFiles/gz_image_bridge_double.dir
+/home/tejas/Drone/camera_bridge_ws/build/camera_bridge/CMakeFiles/gz_image_bridge_rt_left.dir
+/home/tejas/Drone/camera_bridge_ws/build/camera_bridge/CMakeFiles/gz_image_bridge_rt_right.dir
+/home/tejas/Drone/camera_bridge_ws/build/camera_bridge/CMakeFiles/test.dir
+/home/tejas/Drone/camera_bridge_ws/build/camera_bridge/CMakeFiles/edit_cache.dir
+/home/tejas/Drone/camera_bridge_ws/build/camera_bridge/CMakeFiles/rebuild_cache.dir
+/home/tejas/Drone/camera_bridge_ws/build/camera_bridge/CMakeFiles/list_install_components.dir
+/home/tejas/Drone/camera_bridge_ws/build/camera_bridge/CMakeFiles/install.dir
+/home/tejas/Drone/camera_bridge_ws/build/camera_bridge/CMakeFiles/install/local.dir
+/home/tejas/Drone/camera_bridge_ws/build/camera_bridge/CMakeFiles/install/strip.dir

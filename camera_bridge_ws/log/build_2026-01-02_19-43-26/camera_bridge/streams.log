@@ -1,0 +1,38 @@
+[0.009s] Invoking command in '/home/tejas/Drone/camera_bridge_ws/build/camera_bridge': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/tejas/Drone/camera_bridge_ws/build/camera_bridge -- -j16 -l16
+[0.074s] [ 50%] [32mBuilding CXX object CMakeFiles/gz_image_bridge_double.dir/src/gz_image_bridge_double.cpp.o[0m
+[0.074s] [ 50%] [32mBuilding CXX object CMakeFiles/gz_image_bridge.dir/src/gz_image_bridge.cpp.o[0m
+[0.074s] [ 75%] Built target gz_image_bridge_rt_right
+[0.074s] [ 75%] Built target gz_image_bridge_rt_left
+[4.561s] [ 87%] [32m[1mLinking CXX executable gz_image_bridge_double[0m
+[4.568s] [100%] [32m[1mLinking CXX executable gz_image_bridge[0m
+[4.828s] [100%] Built target gz_image_bridge
+[4.832s] [100%] Built target gz_image_bridge_double
+[4.844s] Invoked command in '/home/tejas/Drone/camera_bridge_ws/build/camera_bridge' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/tejas/Drone/camera_bridge_ws/build/camera_bridge -- -j16 -l16
+[4.858s] Invoking command in '/home/tejas/Drone/camera_bridge_ws/build/camera_bridge': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/tejas/Drone/camera_bridge_ws/build/camera_bridge
+[4.866s] -- Install configuration: ""
+[4.867s] -- Installing: /home/tejas/Drone/camera_bridge_ws/install/camera_bridge/lib/camera_bridge/gz_image_bridge
+[4.869s] -- Set non-toolchain portion of runtime path of "/home/tejas/Drone/camera_bridge_ws/install/camera_bridge/lib/camera_bridge/gz_image_bridge" to ""
+[4.869s] -- Installing: /home/tejas/Drone/camera_bridge_ws/install/camera_bridge/lib/camera_bridge/gz_image_bridge_double
+[4.872s] -- Set non-toolchain portion of runtime path of "/home/tejas/Drone/camera_bridge_ws/install/camera_bridge/lib/camera_bridge/gz_image_bridge_double" to ""
+[4.872s] -- Up-to-date: /home/tejas/Drone/camera_bridge_ws/install/camera_bridge/lib/camera_bridge/gz_image_bridge_rt_left
+[4.873s] -- Up-to-date: /home/tejas/Drone/camera_bridge_ws/install/camera_bridge/lib/camera_bridge/gz_image_bridge_rt_right
+[4.873s] -- Up-to-date: /home/tejas/Drone/camera_bridge_ws/install/camera_bridge/share/camera_bridge/launch
+[4.873s] -- Up-to-date: /home/tejas/Drone/camera_bridge_ws/install/camera_bridge/share/camera_bridge/launch/camera_left.launch.py
+[4.873s] -- Up-to-date: /home/tejas/Drone/camera_bridge_ws/install/camera_bridge/share/camera_bridge/launch/camera_stereo.launch.py
+[4.873s] -- Up-to-date: /home/tejas/Drone/camera_bridge_ws/install/camera_bridge/share/camera_bridge/launch/camera_right.launch.py
+[4.873s] -- Up-to-date: /home/tejas/Drone/camera_bridge_ws/install/camera_bridge/share/ament_index/resource_index/package_run_dependencies/camera_bridge
+[4.873s] -- Up-to-date: /home/tejas/Drone/camera_bridge_ws/install/camera_bridge/share/ament_index/resource_index/parent_prefix_path/camera_bridge
+[4.873s] -- Up-to-date: /home/tejas/Drone/camera_bridge_ws/install/camera_bridge/share/camera_bridge/environment/ament_prefix_path.sh
+[4.873s] -- Up-to-date: /home/tejas/Drone/camera_bridge_ws/install/camera_bridge/share/camera_bridge/environment/ament_prefix_path.dsv
+[4.873s] -- Up-to-date: /home/tejas/Drone/camera_bridge_ws/install/camera_bridge/share/camera_bridge/environment/path.sh
+[4.874s] -- Up-to-date: /home/tejas/Drone/camera_bridge_ws/install/camera_bridge/share/camera_bridge/environment/path.dsv
+[4.874s] -- Up-to-date: /home/tejas/Drone/camera_bridge_ws/install/camera_bridge/share/camera_bridge/local_setup.bash
+[4.874s] -- Up-to-date: /home/tejas/Drone/camera_bridge_ws/install/camera_bridge/share/camera_bridge/local_setup.sh
+[4.874s] -- Up-to-date: /home/tejas/Drone/camera_bridge_ws/install/camera_bridge/share/camera_bridge/local_setup.zsh
+[4.874s] -- Up-to-date: /home/tejas/Drone/camera_bridge_ws/install/camera_bridge/share/camera_bridge/local_setup.dsv
+[4.874s] -- Installing: /home/tejas/Drone/camera_bridge_ws/install/camera_bridge/share/camera_bridge/package.dsv
+[4.874s] -- Up-to-date: /home/tejas/Drone/camera_bridge_ws/install/camera_bridge/share/ament_index/resource_index/packages/camera_bridge
+[4.874s] -- Up-to-date: /home/tejas/Drone/camera_bridge_ws/install/camera_bridge/share/camera_bridge/cmake/camera_bridgeConfig.cmake
+[4.874s] -- Up-to-date: /home/tejas/Drone/camera_bridge_ws/install/camera_bridge/share/camera_bridge/cmake/camera_bridgeConfig-version.cmake
+[4.874s] -- Up-to-date: /home/tejas/Drone/camera_bridge_ws/install/camera_bridge/share/camera_bridge/package.xml
+[4.876s] Invoked command in '/home/tejas/Drone/camera_bridge_ws/build/camera_bridge' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/tejas/Drone/camera_bridge_ws/build/camera_bridge

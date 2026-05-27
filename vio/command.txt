@@ -1,0 +1,1 @@
+ros2 run orbslam3_wrapper orbslam3_node --ros-args   -p vocab_path:=/home/tejas/Drone/vio/ORB_SLAM3/Vocabulary/ORBvoc.txt   -p config_path:=/home/tejas/Drone/vio/ros_ws/install/orbslam3_wrapper/share/orbslam3_wrapper/config/stereo_inertial.yaml

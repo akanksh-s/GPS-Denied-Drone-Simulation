@@ -1,0 +1,19 @@
+Simulation :
+
+┌──────────────────────┐
+│      Gazebo           │
+│  (World + Drone Model)│
+└───────────┬──────────┘
+            │ Simulated Sensor Data
+            ▼
+┌──────────────────────┐
+│        PX4            │
+│ (Autopilot Firmware)  │
+└───────────┬──────────┘
+            │ Motor Commands
+            ▼
+┌──────────────────────┐
+│      Gazebo           │
+│ (Updates drone motion)│
+└──────────────────────┘
+
